@@ -30,7 +30,7 @@ The dashboard features **4 analytical pages and 2 interactive themes (Light & Da
 
 ![Experience Analysis Dark Theme](image4.png)
 
-### 5. Attrition Analysis – Dark Theme
+### 5. Attrition Analysis – Light Theme
 
 ![Attrition Analysis Dark Theme](image5.png)
 
